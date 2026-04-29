@@ -1,0 +1,23 @@
+# Cricket Performance Analyzer — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Core web framework
+flask>=3.0.0
+Werkzeug>=3.0.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# HTTP requests (live API calls)
+requests>=2.31.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# ── AI Chatbot backends (OPTIONAL) ────────────────────────────────────────────
+# Uncomment the one(s) you want to use.
+# Without either, the built-in rule-based bot is used automatically.
+
+# openai>=1.0.0         # For OpenAI GPT  — set OPENAI_API_KEY in .env
+# anthropic>=0.20.0     # For Claude       — set ANTHROPIC_API_KEY in .env
